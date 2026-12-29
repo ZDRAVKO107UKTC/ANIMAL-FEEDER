@@ -5,8 +5,8 @@
 #include <Stepper.h>
 
 // Wi-Fi credentials
-const char* ssid = "Test";
-const char* password = "12345678";
+const char* ssid = "YOUR_WIFI_NAME";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 // Stepper motor settings
 #define STEPS_PER_REV 2048
